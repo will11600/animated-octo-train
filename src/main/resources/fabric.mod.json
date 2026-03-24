@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "examplemod",
+	"id": "better_than_silence",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This mod aims to help new BTA modders.",
+	"name": "Better Than Silence",
+	"description": "Adds environmental ambience based on the player's surroundings.",
 	"authors": [
-		"Turnip Labs"
+		"William Brocklesby"
 	],
 	"contact": {
 		"homepage": "",
@@ -15,21 +15,18 @@
 	"license": "CC0-1.0",
 	"environment": "*",
 	"entrypoints": {
-		"main": [
-			"turniplabs.examplemod.ExampleMod"
+		"client": [
+			"wb.betterThanSilence.SoundRepository"
 		],
 		"beforeGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"wb.betterThanSilence.SoundRepository"
 		],
 		"afterGameStart": [
-			"turniplabs.examplemod.ExampleMod"
-		],
-		"recipesReady": [
-			"turniplabs.examplemod.ExampleMod"
+			"wb.betterThanSilence.SoundRepository"
 		]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+		"betterThanSilence.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",
