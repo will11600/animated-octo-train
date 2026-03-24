@@ -126,4 +126,7 @@ tasks {
 	}
 }
 // Removes LWJGL2 dependencies
-configurations.configureEach { exclude(group = "org.lwjgl.lwjgl") }
+configurations.configureEach {
+	exclude(group = "org.lwjgl.lwjgl")
+	exclude(group = "com.formdev", module = "flatlaf")
+}
