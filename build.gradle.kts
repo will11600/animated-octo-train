@@ -46,6 +46,7 @@ dependencies {
     minecraft("::${libs.versions.bta.get()}")
 
 	runtimeOnly(libs.clientJar)
+	compileOnly(libs.clientJar)
 	implementation(libs.loader)
 	// If you do not need Halplibe you can comment out or delete this line.
 	implementation(libs.halplibe)
